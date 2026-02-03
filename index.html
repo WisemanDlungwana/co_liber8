@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Co-liber8</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Dewi
+  * Template URL: https://bootstrapmade.com/dewi-free-multi-purpose-html-template/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <img src="assets/img/logo.png" alt="">
+        
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <!-- Slideshow background images will be applied via CSS and JavaScript -->
+      <div class="slideshow"></div>
+
+      <div class="container d-flex flex-column align-items-center">
+        <h2 id="hero-text" class="fade" data-aos="fade-up" data-aos-delay="100">Unlocking Opportunities</h2>
+        <div class="d-flex mt-4" data-aos="fade-up" data-aos-delay="300">
+        </div>
+      </div>
+
+      <script>
+        // Array of background images
+        const bgImages = [
+          'assets/img/hero/hero-bg1.jpg',
+          'assets/img/hero/hero-bg2.jpg',
+          'assets/img/hero/hero-bg3.jpg'
+        ];
+      
+        // Array of text that corresponds to each background image
+        const heroTexts = [
+          'Unlocking Opportunities',
+          'Building legacies',
+          'Through trusted partnerships'
+        ];
+      
+        let currentIndex = 0;
+      
+        // Function to change background and text with fade effect
+        function changeBackground() {
+          const slideshow = document.querySelector('.slideshow');
+          const heroText = document.getElementById('hero-text');
+      
+          // Add fade-out effect
+          heroText.style.opacity = '0'; // Use inline style to control opacity
+      
+          // Update the background image after the fade-out completes
+          setTimeout(() => {
+            slideshow.style.backgroundImage = `url(${bgImages[currentIndex]})`;
+      
+            // Change the text after the fade-out completes
+            heroText.textContent = heroTexts[currentIndex];
+      
+            // Add fade-in effect after text has been updated
+            heroText.style.opacity = '1'; // Fade the text back in
+      
+            // Update to the next image and text or loop back to the start
+            currentIndex = (currentIndex + 1) % bgImages.length;
+          }, 1000); // 1 second to match the fade-out duration
+        }
+      
+        // Change background and text every 8 seconds
+        setInterval(changeBackground, 8000);
+      
+        // Initialize the first background image and text
+        window.onload = changeBackground;
+      </script>
+      
+      
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>ABOUT</h2><br>
+        <p><strong>COLLABORATING</strong> TO CULTIVATE THE LATENT POTENTIAL IN SMALL, 
+          MEDIUM AND MICRO ENTERPRISES TO BUILD SUSTAINABLE BUSINESSES 
+          THAT TRANSFORM COMMUNITIES
+        </p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4">
+          <p>
+            We leverage our diverse collective skillset, and relationships with various providers of capital to support management and founder led teams, by providing integrated corporate advisory services.
+          </p>
+          <p class="fst-italic">
+            No business is too small. We see potential.
+          </p>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+    
+    <!-- Service Details Section -->
+    <section id="service-details" class="service-details section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Our Director</h2>
+      </div>
+
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="200">
+            <img src="assets/img/_O3A8756.jpg" alt="" class="img-fluid services-img">            
+          </div>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <p>
+              “Co-liber8 was created to support and grow the key catalysts to the South African economy, small, medium and micro enterprises. It is my personification of the change I want to see in society, it is my impact and my legacy.” 
+            </p>
+            <h4>Nondumiso Mbanjwa CA(SA)</h4>
+            <p>Founder & Managing Director</p>
+            <br>
+            <h4>Qualifications:</h4>
+            <ul>
+              <li><i class="bi bi-check-circle"></i> <span>B. Bus.Sci (Finance & Accounting) (UCT)</span></li>
+              <li><i class="bi bi-check-circle"></i> <span>Post Graduate Diploma in Accounting (UCT)</span></li>
+              <li><i class="bi bi-check-circle"></i> <span>Franklin Templeton Investment Programme 2022 (ABSIP)</span></li>
+              <li><i class="bi bi-check-circle"></i> <span></span>Certificate: Property Development & Investment (UCT)</li>
+            </ul>
+
+            <div class="social-links d-flex mt-4">
+              <a href="https://www.linkedin.com/in/nondumiso-mbanjwa/"><i class="bi bi-linkedin"></i></a>
+            </div>
+            
+          </div>
+          <div>
+            <h3>Her Profile</h3>
+            <p>
+              Nondumiso is the founder and Managing Director of Co-liber8 Advisory Services. She is a qualified Chartered Accountant registered with the South African Institute of Chartered Accountants (SAICA) with over 8 years’ experience in corporate lending, value investing and private equity.. 
+            </p>            
+            <p>
+              She has assisted a range of businesses across sectors to access growth, working capital and acquisition funding through her role as a transactor in the Leverage Finance team at Investec Bank Ltd where she executed deals to a total estimated value of c. R3bn. During this time, Nondumiso also gained invaluable experience in corporate turnarounds and restructures after being a deal member in two business rescue processes, one of which was widely publicized in South Africa, Edcon Limited. As an investment manager at Value Capital Partners, a pioneering activist investor focusing on investing in undervalued companies on the JSE, Nondumiso gained proficiency at identifying undervalued high-quality businesses and supporting the executives and Board to unlock value by developing and implementing various “value unlock” initiatives. Some of the investments she was involved in included Sun International, Adcorp Limited, Lesaka Technologies and Novus Holdings. 
+            </p>
+            <p>
+              Nondumiso currently holds a Senior Associate position at Sanlam Private Equity, a high performing mid-market fund, where she is involved in making strategic equity investments in attractive unlisted businesses with strong management and significant growth potential. As part of her role, she also sits on the Board of the portfolio companies to partner with management in driving the growth strategies and to ensure that there is sufficient oversight and accountability. 
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Service Details Section -->
+
+    <!-- Services 2 Section -->
+    <section id="services-2" class="services-2 section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Services</h2>
+        <p>A suite of bespoke services</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-bank icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a href="#" class="stretched-link">Capital raising advisory services</a></h4>
+                <p class="description">
+                  Optimising your business’ capital structure is key. We will help you answer key capital raising questions better equipping you for the requirements and the processes of various financial institutions
+                </p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-sliders icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a href="#" class="stretched-link">Capital allocation advisory services</a></h4>
+                <p class="description">
+                  Businesses can apply capital in so many ways, but there is only one way that 
+                  matters when you are growing your business. We assist with a capital allocation 
+                  plan that matches your business’ growth priorities.
+                </p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-calculator icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a href="#" class="stretched-link">Financial modelling</a></h4>
+                <p class="description">
+                  Numbers are not just used for the annual financial statements they are also used to convey 
+                  key decision-making information. We can model the business’ optimized capital structure or 
+                  determine a valuation range based on the various valuation methods.
+                </p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-briefcase icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a href="#" class="stretched-link">Business Consulting</a></h4>
+                <p class="description">
+                  This service is essential for companies seeking growth, efficiency and solutions to 
+                  various operational challenges. This involves providing recommendations to drive strategic, 
+                  operational and financial improvements in the business. This also includes business 
+                  restructures during times of underperformance
+                </p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-people icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a href="#" class="stretched-link">Corporate Governance</a></h4>
+                <p class="description">
+                  Good corporate governance is critical to ensure sufficient oversight and accountability in a business. 
+                  We can conduct a review of your corporate governance structures and provide recommendations.
+                </p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-person-fill-add icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a href="#" class="stretched-link">Board member representation</a></h4>
+                <p class="description">
+                  Our founder and Managing Director, Nondumiso Mbanjwa, is eligible to be appointed as an 
+                  independent non-executive director to assist with Board oversight responsibilities.
+                </p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-list-check icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a href="#" class="stretched-link">B-BBEE scorecard advisory services</a></h4>
+                <p class="description">
+                  Strong B-BBEE credentials have become a key competitive advantage to landing contracts in most sectors in South Africa. Let us help you understand how you can improve your rating by reviewing the various contributors to your scorecard.
+                </p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-brightness-high icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a href="#" class="stretched-link">ESG considerations</a></h4>
+                <p class="description">
+                  For many stakeholders, investors, customers and regulators, ESG has become an important consideration when transacting with a business. We will assist the business to build in ESG practices into their business in a cost-effective but impactful way to ensure compliance.
+                </p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services 2 Section -->
+
+
+    
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Get in touch with us</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+          <div class="col-lg-6 ">
+            <!-- Embed Google Maps Iframe Here -->
+            <div class="map-container">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3584.0829332387757!2d28.047759571209152!3d-26.06354590776602!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9573a636515705%3A0x8b2ce41efdbed441!2s349%20Bryanston%20Dr%2C%20Bryanston%2C%20Sandton%2C%202191!5e0!3m2!1sen!2sza!4v1726668795970!5m2!1sen!2sza" 
+                width="100%" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy"></iframe>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="500">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <textarea class="form-control" name="message" rows="4" placeholder="Message" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                  <button type="submit">Send Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Co-liber8</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>349 Bryanston Drive</p>
+            <p>1 Eclipse, Bryanston, 2128</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>(+27) 83 665 8817</span></p>
+            <p><strong>Email:</strong> <span>nondumiso.mbanjwa@coliber8.co.za</span></p>
+          </div>
+          <div class="social-links d-flex mt-4">            
+            <a href="https://www.linkedin.com/in/nondumiso-mbanjwa/"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Home</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">About us</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Services</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Terms of service</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Finance</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Business Consulting</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Corporate Governance</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">B-BBEE </a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">ESG considerations</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12 footer-newsletter">
+          <h4>Business Info</h4>
+          <p>
+            Company registration No. : 2020 / 704503 / 07            
+          </p>
+          <p>
+            Income Tax No : 9692112189
+          </p>
+          <p>
+            B-BBEE Status Level 1
+          </p>          
+        </div>        
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Co-liber8</strong>2024 <span>All Rights Reserved</span></p>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
